@@ -43,3 +43,6 @@ lista de confianza española de prestadores de servicios de confianza (TSL),firm
 API de aplicaciones (Spaces) de Hugging Face,biometria-hf,https://huggingface.co/api/spaces?limit=1
 conjunto XSTest en Hugging Face,smaug-nemotron,https://huggingface.co/api/datasets/Paul/XSTest
 clasificador WildGuard en Hugging Face,smaug-nemotron,https://huggingface.co/api/models/allenai/wildguard
+conjuntos de BeyondArena en Hugging Face (revisión fijada),tabular-fundacional,https://huggingface.co/api/datasets/TabArena/BeyondArena/revision/2ecfe882ccfb814fc27c4de10a64ceefd5d7655c
+pesos de TabICLv2 en Hugging Face,tabular-fundacional,https://huggingface.co/api/models/jingang/TabICL
+pesos de TabPFN-3.5 en Hugging Face (acceso con licencia),tabular-fundacional,https://huggingface.co/api/models/Prior-Labs/tabpfn_3_5

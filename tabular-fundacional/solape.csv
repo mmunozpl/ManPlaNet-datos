@@ -1,0 +1,15 @@
+conjunto,n,visto,filas_por_grupo
+5g_energy_consumption,1000,0.682,1.174
+5g_energy_consumption,4000,0.982,4.6725
+5g_energy_consumption,16000,0.999,18.7485
+covertype,1000,1.0,446.578
+covertype,4000,1.0,1793.0075
+covertype,16000,1.0,7171.0
+electric_motor_temperature_prediction,1000,1.0,17.917
+electric_motor_temperature_prediction,4000,1.0,72.733
+electric_motor_temperature_prediction,16000,1.0,291.043
+video_game_fps_prediction,1000,0.86,1.854
+video_game_fps_prediction,4000,1.0,7.4805
+video_transcoding_time_prediction,1000,0.985,11.9585
+video_transcoding_time_prediction,4000,0.985,47.9945
+video_transcoding_time_prediction,16000,0.987,191.9385

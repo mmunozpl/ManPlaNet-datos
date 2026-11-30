@@ -1,0 +1,16 @@
+# versiones exactas con que se midió, en Python 3.14.10 (Linux x86-64)
+# la rueda de torch es la de CUDA 13.2 (índice de PyTorch cu132)
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10
+torch==2.15.0
+tabicl==2.2.0
+tabpfn==10.3.0
+huggingface-hub==2.5.0
+safetensors==0.8.0
+tqdm==4.70.1

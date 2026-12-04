@@ -1,0 +1,28 @@
+{
+  "conjunto": "thrd-jj3r",
+  "nombre": "Receptes facturades al Servei Català de la Salut",
+  "atribucion": "Servei Català de la Salut (SCS)",
+  "licencia": "https://administraciodigital.gencat.cat/ca/dades/dades-obertes/informacio-practica/llicencies/",
+  "datos_actualizados": "2025-12-15",
+  "fecha_consulta": "2026-12-04",
+  "columnas": [
+    "any",
+    "mes",
+    "codi_regio_sanitaria",
+    "regio_sanitaria",
+    "grup_edat",
+    "sexe",
+    "codi_atc_1",
+    "atc_1",
+    "codi_atc_2",
+    "atc_2",
+    "codi_atc_3",
+    "atc_3",
+    "codi_atc_4",
+    "atc_4",
+    "nombre_receptes",
+    "nombre_envasos",
+    "import_integre",
+    "aportacio_catsalut"
+  ]
+}

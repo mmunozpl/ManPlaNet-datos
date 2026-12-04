@@ -1,0 +1,22 @@
+{
+  "beta_laborable": 0.02365444596782673,
+  "beta_sabado": 0.004442724475099524,
+  "peso_sabado": 0.18781773545413977,
+  "escala_residuo": 0.012696715829303967,
+  "meses_ajuste": 108,
+  "meses_atipicos": [
+    "2020-04",
+    "2020-05",
+    "2020-07",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-11",
+    "2022-01",
+    "2022-02"
+  ],
+  "var_residual_con_calendario": 0.017766309083869895,
+  "var_residual_sin_calendario": 0.05958824004316754,
+  "parte_explicada_calendario": 0.7018487360761211
+}

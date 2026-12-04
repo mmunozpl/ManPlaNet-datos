@@ -1,0 +1,12 @@
+control,descripcion,filas,receptes,envasos,importe,aportacio
+filas,total de filas del conjunto,7921921.0,1440425941.0,1441026764.0,18739741207.1,17077452564.29
+nulos,alguna medida vacía,0.0,,,,
+negativos,alguna medida negativa,0.0,,,,
+envases_bajo_recetas,menos envases que recetas,0.0,,,,
+aportacion_sobre_importe,aportación del CatSalut mayor que el importe a PVP,322.0,1375.0,1375.0,10803.93,19752.77
+importe_cero_con_aportacion,importe a PVP cero con aportación positiva,293.0,1134.0,1134.0,0.0,8822.57
+recetas_cero,fila con cero recetas,118.0,0.0,0.0,0.0,0.0
+sin_region,región «Sense especificar» o «Altres»,133733.0,7178731.0,7197385.0,91833094.57,80791142.96
+sin_atc,código ATC de primer nivel que no es del sistema ATC,89351.0,58934897.0,59439168.0,1538809845.98,1461374516.79
+sin_edad_sexo,edad o sexo «Sense especificar» o «Altres»,44593.0,6913047.0,6928221.0,88929746.2,78290166.53
+claves_duplicadas,"combinaciones de mes, región, edad, sexo y ATC4 repetidas",0.0,,,,

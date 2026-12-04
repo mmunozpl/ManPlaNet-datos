@@ -47,3 +47,5 @@ conjuntos de BeyondArena en Hugging Face (revisión fijada),tabular-fundacional,
 pesos de TabICLv2 en Hugging Face,tabular-fundacional,https://huggingface.co/api/models/jingang/TabICL
 pesos de TabPFN-3.5 en Hugging Face (acceso con licencia),tabular-fundacional,https://huggingface.co/api/models/Prior-Labs/tabpfn_3_5
 lista Tranco 94LV2 (identificador fijado),pqc-tls,https://tranco-list.eu/api/lists/id/94LV2
+conjunto thrd-jj3r del CatSalut (API Socrata),recetas-catsalut,https://analisi.transparenciacatalunya.cat/resource/thrd-jj3r.json?$limit=1
+tablas mensuales de facturación de recetas del Ministerio de Sanidad,recetas-catsalut,https://www.sanidad.gob.es/areas/farmacia/consumoMedicamentos/facturacionRecetas/totales/home.htm

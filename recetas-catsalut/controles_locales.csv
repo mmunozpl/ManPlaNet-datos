@@ -1,0 +1,9 @@
+control,descripcion,filas,valor
+meses_ausentes,meses sin datos entre el primero y el último,0.0,
+jerarquia_atc_rota,"códigos ATC4 que no empiezan por su ATC3, ATC2 y ATC1",0.0,
+atc4_con_varios_nombres,códigos ATC4 con más de una descripción,11.0,
+etiquetas_edad,etiquetas de grupo de edad distintas (tramos escritos de dos formas),40.0,
+ultimo_mes,último mes publicado,,2025-10
+ultimo_mes_sanidad,último mes publicado por Sanidad,,2026-08
+tablas_sanidad_repetidas,tablas de Sanidad que repiten las del mes anterior,3.0,2017-10 recetas
+datos_actualizados,fecha de la última carga de filas en el portal,,2025-12-15

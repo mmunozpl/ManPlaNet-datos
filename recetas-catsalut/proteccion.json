@@ -1,0 +1,17 @@
+{
+  "umbral_recetas": 3,
+  "mes_atc4": {
+    "celdas_pequenas": 719,
+    "celdas_complementarias": 3,
+    "recetas": 972,
+    "importe": 34903.82,
+    "grupos_bajo_umbral": 0
+  },
+  "mes_regio_atc1": {
+    "celdas_pequenas": 327,
+    "celdas_complementarias": 39,
+    "recetas": 1327,
+    "importe": 46200.2,
+    "grupos_bajo_umbral": 0
+  }
+}

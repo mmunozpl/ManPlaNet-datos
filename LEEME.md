@@ -66,6 +66,7 @@ el guion:
 ├── smaug-nemotron/  # leer un modelo de pesos abiertos sin ejecutarlo: censo de los tensores por rangos de bytes, rango de la diferencia, historial de la ficha, ruido de los bancos y código remoto de Smaug-Nemotron frente a su base; contraste con dos derivados e inventario de pares; evaluación del comportamiento de cinco modelos Qwen con XSTest y WildGuard
 ├── tabular-fundacional/ # TabPFN-3.5 y TabICLv2 frente a cuatro árboles de gradiente en siete conjuntos de BeyondArena, con particiones aleatorias, por grupos y temporales, tres tamaños y cinco semillas; los datos de origen no se redistribuyen
 ├── pqc-tls/         # adopción postcuántica en TLS: intercambio de claves y autenticación de 2.079 dominios de la lista Tranco (los 1.000 primeros, los 1.000 primeros del dominio español .es y los .gob.es) sondeados con OpenSSL; cada dominio va con un código, sin su nombre
+├── recetas-catsalut/ # recetas facturadas al CatSalut: controles de calidad, cuadre con las tablas de Sanidad, modelo de calendario, descomposición del importe y un modelo en estrella para cuadros de mando
 ├── vigencia-boe/     # manifiesto diario de los 350 códigos electrónicos del BOE
 ├── pyproject.toml    # las versiones exactas con que se dibujaron las figuras
 ├── uv.lock           # el bloqueo: esas versiones y las de todo lo que arrastran
@@ -125,6 +126,7 @@ con la semilla y los parámetros de la simulación.
 | [Qué podemos saber de un modelo de pesos abiertos antes de desplegarlo](https://manpla.net/posts/leer-un-modelo-abierto/) | `smaug-nemotron/generar.py` · `smaug-nemotron/conducta.py` | `smaug-nemotron/resumen.json`, `censo_componentes.csv`, `rango.csv`, `ficha_versiones.csv`, `ruido.csv`, `codigo.csv`, `contraste_*.csv`, `inventario.csv`, `conducta_resumen.csv`, `conducta_pares.csv`, `conducta_revision.csv` y los demás de la carpeta |
 | [Cuándo los modelos fundacionales tabulares pierden su ventaja frente a los árboles de gradiente](https://manpla.net/posts/fundacionales-tabulares-frente-a-arboles/) | `tabular-fundacional/generar.py` | `tabular-fundacional/resultados.csv`, `ventaja.csv`, `resumen.csv`, `por_conjunto.csv`, `efecto_id.csv`, `tiempos.csv`, `solape.csv`, `conjuntos.csv` |
 | [La IA y la criptografía de internet. Qué se ha descubierto y hasta dónde llega la migración postcuántica](https://manpla.net/posts/ia-cifrado-que-falta-por-migrar/) | `pqc-tls/generar.py` | `pqc-tls/sondeo.csv`, `resumen.csv`, `lista_meta.json`, `sondeo_meta.json` |
+| [Escaparate y trastienda de los datos. Gráficos y tableros para quien decide y para quien los prepara](https://manpla.net/posts/escaparate-y-trastienda-de-los-datos/) | `recetas-catsalut/generar.py` | `recetas-catsalut/serie_mensual.csv`, `cuadre.csv`, `modelo.json`, `modelo_mensual.csv`, `descomposicion_atc4.csv`, `controles_servidor.csv`, `controles_locales.csv`, `cuadro/` y los demás de la carpeta |
 | [Vigencia de los códigos normativos del BOE](https://manpla.net/temas/vigencia-codigos-normativos-boe/) | el de la página viva, diario | `vigencia-boe/manifiesto.csv`, `resumen-fichas.json` |
 
 Las cifras de cada artículo corresponden a la instantánea de su fecha, que
@@ -165,6 +167,7 @@ python biometria-hf/generar.py todo   # API pública de Hugging Face, sin creden
 python smaug-nemotron/generar.py        # API pública y rangos de bytes de Hugging Face, sin GPU ni credenciales; alrededor de una hora
 python tabular-fundacional/generar.py --etapa datos   # luego medir y resumir (ver su LEEME); los fundacionales piden GPU NVIDIA y TabPFN-3.5, aceptar su licencia; unas dos horas y media
 python pqc-tls/generar.py --etapa resumen   # recalcula el resumen del sondeo publicado; sin --etapa repite el sondeo en vivo (OpenSSL 3.5 o posterior, unos seis minutos) y sobrescribe los ficheros
+python recetas-catsalut/generar.py --etapa resumen   # recalcula serie, cuadre, modelo y descomposiciones sin consultar los portales; sin --etapa repite las consultas al portal de la Generalitat y la descarga de Sanidad (unos cinco minutos) y sobrescribe los ficheros
 python guardarrailes/ola.py          # la API de modelos de Hugging Face; segundos
 python guardarrailes/generar.py      # necesita GPU NVIDIA y requirements-gpu.txt; unas cuatro horas en una RTX 5090
 python videovigilancia/generar.py    # 37 ficheros de la Plataforma de Contratación (unos 6 GB) y los pliegos a una petición por segundo; varias horas
@@ -216,6 +219,7 @@ para volver a tomar la instantánea está `generar.py`.
 - [`smaug-nemotron/reproducir.ipynb`](https://mybinder.org/v2/gh/mmunozpl/ManPlaNet-datos/main?labpath=smaug-nemotron%2Freproducir.ipynb)
 - [`tabular-fundacional/reproducir.ipynb`](https://mybinder.org/v2/gh/mmunozpl/ManPlaNet-datos/main?labpath=tabular-fundacional%2Freproducir.ipynb)
 - [`pqc-tls/reproducir.ipynb`](https://mybinder.org/v2/gh/mmunozpl/ManPlaNet-datos/main?labpath=pqc-tls%2Freproducir.ipynb)
+- [`recetas-catsalut/reproducir.ipynb`](https://mybinder.org/v2/gh/mmunozpl/ManPlaNet-datos/main?labpath=recetas-catsalut%2Freproducir.ipynb)
 - [`guardarrailes/reproducir.ipynb`](https://mybinder.org/v2/gh/mmunozpl/ManPlaNet-datos/main?labpath=guardarrailes%2Freproducir.ipynb)
 - [`videovigilancia/reproducir.ipynb`](https://mybinder.org/v2/gh/mmunozpl/ManPlaNet-datos/main?labpath=videovigilancia%2Freproducir.ipynb)
 - [`hf-activos/reproducir.ipynb`](https://mybinder.org/v2/gh/mmunozpl/ManPlaNet-datos/main?labpath=hf-activos%2Freproducir.ipynb)
@@ -335,4 +339,5 @@ Los guiones, bajo [Apache-2.0](LICENSE). Las mediciones propias (`kev`,
 - **Hugging Face (caras sintéticas y detectores)**: `biometria-hf` publica los identificadores, metadatos y recuentos que devuelve la API pública, sin pesos, código ni imágenes; los nombres de las herramientas de intercambio de caras solo están en sus CSV.
 - **Modelos de pesos abiertos y XSTest**: `smaug-nemotron` publica recuentos, cabeceras, diferencias por ventanas y cifras transcritas de las fichas, sin pesos; las respuestas de los modelos a XSTest no se publican, solo sus recuentos y las etiquetas de la revisión a mano. XSTest es CC BY 4.0 y WildGuard, Apache-2.0.
 - **BeyondArena, TabICLv2 y TabPFN-3.5**: `tabular-fundacional` publica métricas de error y tiempos, sin los datos de origen, que conservan el copyright de sus autores y se descargan de `TabArena/BeyondArena` a la revisión fijada, ni predicciones de los modelos. Los pesos de TabICLv2 son BSD-3-Clause; los de TabPFN-3.5 llevan la licencia no comercial de Prior Labs, que no admite su uso en producción.
+- **CatSalut y Ministerio de Sanidad**: `recetas-catsalut` publica agregados del conjunto «Receptes facturades al Servei Català de la Salut» (`thrd-jj3r`), con atribución al Servei Català de la Salut y bajo la [Llicència oberta d'ús d'informació - Catalunya](https://administraciodigital.gencat.cat/ca/dades/dades-obertes/informacio-practica/llicencies/), y las cifras de Cataluña, Andalucía y el total nacional de las tablas mensuales de facturación de recetas del Ministerio de Sanidad, reutilizables citando la fuente según su aviso legal. Son agregados sin identificadores directos, y los dos más finos se publican con las celdas de menos de tres recetas agrupadas (ver `recetas-catsalut/LEEME.md`).
 - **Tranco**: `pqc-tls` descarga la lista `94LV2` de tranco-list.eu por su identificador y no la redistribuye. El sondeo publicado identifica cada dominio con un código que no permite volver a su nombre, sin su puesto en la lista, y agrupa en «otros» los emisores de certificado con menos de diez observaciones.

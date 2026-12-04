@@ -10,8 +10,9 @@ con que se autentica.
 
 - **Lista**: Tranco, edición del 3 de diciembre de 2026 (identificador
   `94LV2`: 30 días, cinco fuentes, un millón de dominios).
-- **Conjuntos**: los 1.000 primeros dominios del mundo, los 1.000 primeros
-  `.es` (de los 5.179 de la lista, sin los `.gob.es`) y los 80 `.gob.es` de
+- **Conjuntos**: los 1.000 primeros dominios de la lista (`mundo` en el CSV),
+  los 1.000 primeros del dominio español `.es` (de los 5.179 de la lista, sin
+  los `.gob.es`) y los 80 `.gob.es` de
   la lista. Un dominio pertenece a los dos primeros: 2.080 observaciones de
   2.079 dominios.
 - **Sondeo**: con OpenSSL 3.6.3, una conexión al puerto 443 con SNI que

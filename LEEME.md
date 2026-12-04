@@ -65,7 +65,7 @@ el guion:
 ├── biometria-hf/    # caras sintéticas y sus detectores en Hugging Face: aplicaciones y modelos de intercambio de caras frente a detectores, en marcha, descargas y qué mencionan sus fichas; instantánea del 26-11-2026
 ├── smaug-nemotron/  # leer un modelo de pesos abiertos sin ejecutarlo: censo de los tensores por rangos de bytes, rango de la diferencia, historial de la ficha, ruido de los bancos y código remoto de Smaug-Nemotron frente a su base; contraste con dos derivados e inventario de pares; evaluación del comportamiento de cinco modelos Qwen con XSTest y WildGuard
 ├── tabular-fundacional/ # TabPFN-3.5 y TabICLv2 frente a cuatro árboles de gradiente en siete conjuntos de BeyondArena, con particiones aleatorias, por grupos y temporales, tres tamaños y cinco semillas; los datos de origen no se redistribuyen
-├── pqc-tls/         # adopción postcuántica en TLS: intercambio de claves y autenticación de 2.079 dominios de la lista Tranco (mundo, .es y .gob.es) sondeados con OpenSSL; cada dominio va con un código, sin su nombre
+├── pqc-tls/         # adopción postcuántica en TLS: intercambio de claves y autenticación de 2.079 dominios de la lista Tranco (los 1.000 primeros, los 1.000 primeros del dominio español .es y los .gob.es) sondeados con OpenSSL; cada dominio va con un código, sin su nombre
 ├── vigencia-boe/     # manifiesto diario de los 350 códigos electrónicos del BOE
 ├── pyproject.toml    # las versiones exactas con que se dibujaron las figuras
 ├── uv.lock           # el bloqueo: esas versiones y las de todo lo que arrastran

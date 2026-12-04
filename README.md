@@ -65,7 +65,7 @@ kept) the script:
 ├── biometria-hf/    # synthetic faces and their detectors on Hugging Face: face-swapping applications and models against detectors, running, downloads and what their model cards mention; snapshot of 26-11-2026
 ├── smaug-nemotron/  # reading an open-weight model without running it: tensor census by byte ranges, rank of the difference, model card history, benchmark noise and remote code of Smaug-Nemotron against its base; contrast with two derivatives and an inventory of pairs; behaviour evaluation of five Qwen models with XSTest and WildGuard
 ├── tabular-fundacional/ # TabPFN-3.5 and TabICLv2 against four gradient-boosted tree models on seven BeyondArena datasets, with random, grouped and temporal splits, three sizes and five seeds; the source data are not redistributed
-├── pqc-tls/         # post-quantum adoption in TLS: key exchange and authentication of 2,079 domains from the Tranco list (world, .es and .gob.es) probed with OpenSSL; each domain carries a code, not its name
+├── pqc-tls/         # post-quantum adoption in TLS: key exchange and authentication of 2,079 domains from the Tranco list (the first 1,000, the first 1,000 under the Spanish domain .es and the .gob.es) probed with OpenSSL; each domain carries a code, not its name
 ├── vigencia-boe/     # daily manifest of the BOE's 350 electronic codes
 ├── pyproject.toml    # the exact versions the figures were drawn with
 ├── uv.lock           # the lock: those versions and those of everything they pull in

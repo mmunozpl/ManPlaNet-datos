@@ -12,7 +12,7 @@ Etapas, reejecutables (lo descargado y lo que nombra dominios se guarda en
 ``crudo/``, fuera del control de versiones):
 
 1. ``lista``: la lista Tranco fijada por su identificador y tres conjuntos:
-   los 1.000 primeros dominios del mundo, los 1.000 primeros con dominio de
+   los 1.000 primeros dominios de la lista, los 1.000 primeros con dominio de
    primer nivel ``.es`` (sin ``.gob.es``) y todos los ``.gob.es``.
 2. ``sondeo``: por dominio, un handshake TLS al puerto 443 que ofrece primero
    el grupo híbrido X25519MLKEM768 y después los clásicos (X25519, P-256 y
@@ -124,7 +124,7 @@ def etapa_lista() -> None:
          "dominios_distintos": int(muestras.dominio.nunique())},
         ensure_ascii=False, indent=2) + "\n")
     print(f"lista {TRANCO_ID}: {len(tr):,} dominios; "
-          f"{(muestras.muestra == 'mundo').sum()} del mundo, "
+          f"{(muestras.muestra == 'mundo').sum()} primeros, "
           f"{(muestras.muestra == 'es').sum()} .es (de {len(es):,}), "
           f"{len(gob)} .gob.es")
     # se muestran 15 observaciones aleatorias
